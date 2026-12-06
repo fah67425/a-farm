@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my farm | week 7</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>my farm</h1>
+        </header>
+
+        <div id="stats">
+            <p>coins: <span id="coins">50</span></p>
+            <p>seeds: <span id="seeds">5</span></p>
+        </div>
+
+        <p id="message">you earned</p>
+
+        <section id="farm">
+            <h2>the farm</h2>
+            
+            <div id="parentplot">
+                <div class="plots">
+                    <div class="plot" id="plot1" onclick="plantingandwatering('plot1')">empty plot</div>
+                    <div class="plot" id="plot2" onclick="plantingandwatering('plot2')">empty plot</div>
+                    <div class="plot" id="plot3" onclick="plantingandwatering('plot3')">empty plot</div>
+                </div>
+                <div class="plots">
+                    <div class="plot" id="plot4" onclick="plantingandwatering('plot4')">empty plot</div>
+                    <div class="plot" id="plot5" onclick="plantingandwatering('plot5')">empty plot</div>
+                    <div class="plot" id="plot6" onclick="plantingandwatering('plot6')">empty plot</div>
+                </div>
+                <div class="plots">
+                    <div class="plot" id="plot7" onclick="plantingandwatering('plot7')">empty plot</div>
+                    <div class="plot" id="plot8" onclick="plantingandwatering('plot8')">empty plot</div>
+                    <div class="plot" id="plot9" onclick="plantingandwatering('plot9')">empty plot</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="action">
+            <button id="plantbtn" onclick="plantbtn()">PLANT</button>
+            <button id="waterbtn" onclick="water()">WATER</button>
+            <button id="harvestbtn" onclick="harvest()">HARVEST</button>
+            <button id="openshop" onclick="openshop()">SHOP</button>
+        </section>
+
+        <div id="shop">
+            <h2>farm shop</h2>
+
+            <button onclick="closeshop()" id="closebtn">&lt;</button>
+
+            <div class="shopitem" id="shopseed">
+                <h3>seed</h3>
+                <p>seed to plant a carrot</p>
+                <p>price: 10 coins</p>
+                <button id="buyseed" class="buy" onclick="buyseed()">BUY NOW</button>
+            </div>
+            <div class="shopitem" id="shopbonus">
+                <h3>bonus coin</h3>
+                <p>get higher coin after harvesting 15 → 30</p>
+                <p>price: 80 coins</p>
+                <button id="buybonus" class="buy" onclick="buyupgrade()">BUY NOW</button>
+            </div>
+            <div class="shopitem" id="shophat">
+                <h3>farmer hat</h3>
+                <p>this item does nothing</p>
+                <p>price: 30 coins</p>
+                <button id="buyhat" class="buy">BUY NOW</button>
+            </div>
+
+            <h4 id="shopmessage">welcome to the shop!</h4>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
