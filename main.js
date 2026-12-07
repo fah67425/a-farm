@@ -39,6 +39,10 @@ let upgradepurchased = false;
 let coins = 50;
 let seeds = 5;
 
+let totalcoinearned = 0;
+let totalcarrotharvested = 0;
+let totalseedpurchased = 0;
+
 let harvestbtn = document.getElementById("harvestbtn");
 
 function plantingandwatering(text) {
@@ -135,6 +139,9 @@ function plantingandwatering(text) {
 
     if (plots[0].grown === true && harvestmode === true && text === "plot1") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[0].crop = null;
         plots[0].grown = false;
         plot1watered = false;
@@ -147,6 +154,9 @@ function plantingandwatering(text) {
 
     else if (plots[1].grown === true && harvestmode === true && text === "plot2") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[1].crop = null;
         plots[1].grown = false;
         plot2watered = false;
@@ -159,6 +169,9 @@ function plantingandwatering(text) {
 
     else if (plots[2].grown === true && harvestmode === true && text === "plot3") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[2].crop = null;
         plots[2].grown = false;
         plot3watered = false;
@@ -171,6 +184,9 @@ function plantingandwatering(text) {
 
     else if (plots[3].grown === true && harvestmode === true && text === "plot4") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[3].crop = null;
         plots[3].grown = false;
         plot4watered = false;
@@ -183,6 +199,9 @@ function plantingandwatering(text) {
 
     else if (plots[4].grown === true && harvestmode === true && text === "plot5") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[4].crop = null;
         plots[4].grown = false;
         plot5watered = false;
@@ -195,6 +214,9 @@ function plantingandwatering(text) {
 
     else if (plots[5].grown === true && harvestmode === true && text === "plot6") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[5].crop = null;
         plots[5].grown = false;
         plot6watered = false;
@@ -207,6 +229,9 @@ function plantingandwatering(text) {
 
     else if (plots[6].grown === true && harvestmode === true && text === "plot7") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[6].crop = null;
         plots[6].grown = false;
         plot7watered = false;
@@ -219,6 +244,9 @@ function plantingandwatering(text) {
 
     else if (plots[7].grown === true && harvestmode === true && text === "plot8") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[7].crop = null;
         plots[7].grown = false;
         plot8watered = false;
@@ -231,6 +259,9 @@ function plantingandwatering(text) {
 
     else if (plots[8].grown === true && harvestmode === true && text === "plot9") {
         coins += harvestreward;
+        totalcoinearned += harvestreward;
+        totalcarrotharvested += 1;
+        updatestatistic();
         plots[8].crop = null;
         plots[8].grown = false;
         plot9watered = false;
@@ -480,8 +511,10 @@ function buyseed() {
 
     coins -= 10;
     seeds += 1;
+    totalseedpurchased += 1;
     updatecoin2();
     updateseed();
+    updatestatistic();
     alert("you earned 1 seed!");
     document.getElementById("message").textContent = "+1 seed";
     document.getElementById("message").style.display = "block";
@@ -499,7 +532,29 @@ function buyupgrade() {
     coins -= 80;
     upgradepurchased = true;
     harvestreward = 30;
+    alert("you purchased upgrade, harvest reward is now 30! (15 > 30)");
     document.getElementById("buybonus").disabled = true;
     document.getElementById("buybonus").textContent = "PURCHASED";
     updatecoin2();
 }
+
+function buyhat() {
+    if (coins < 30) {
+        alert("not enough coin, keep planting!");
+        return;
+    }
+
+    coins -= 30;
+    alert("you purchased farmer hat, nothing to do with it!");
+    document.getElementById("buyhat").disabled = true;
+    document.getElementById("buyhat").textContent = "PURCHASED";
+}
+
+function updatestatistic() {
+    document.getElementById("totalcoin").textContent = totalcoinearned;
+    document.getElementById("totalseed").textContent = totalseedpurchased;
+    document.getElementById("totalharvested").textContent = totalcarrotharvested;
+}
+
+
+//ship tomorrow

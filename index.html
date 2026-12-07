@@ -16,6 +16,12 @@
 
         <p id="message">you earned</p>
 
+        <div id="shopstatistic">
+            <p>total coins earned: <span id="totalcoin">0</span></p>
+            <p>total carrot harvested: <span id="totalharvested">0</span></p>
+            <p>total seed purchased: <span id="totalseed">0</span></p>
+        </div>
+
         <section id="farm">
             <h2>the farm</h2>
             
@@ -66,7 +72,7 @@
                 <h3>farmer hat</h3>
                 <p>this item does nothing</p>
                 <p>price: 30 coins</p>
-                <button id="buyhat" class="buy">BUY NOW</button>
+                <button id="buyhat" class="buy" onclick="buyhat()">BUY NOW</button>
             </div>
 
             <h4 id="shopmessage">welcome to the shop!</h4>
