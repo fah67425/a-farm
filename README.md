@@ -6,7 +6,7 @@ Welcome to Little Farm! Plant carrots, water your crops, harvest them and earn c
 
 ## Play the Game
 
-link
+https://fah67425.github.io/a-farm/
 
 ## How to Play
 
@@ -39,6 +39,13 @@ You can purchase more seeds and upgrade your harvesting income.
 - You can purchase seeds multiple times, as long as you have enough coins.
 - The bonus upgrade can only be purchased once.
 - After purchasing the bonus upgrade, its button becomes disabled and displays "Purchased".
+
+## game statistic
+
+you can monitor your progress in the game statistic such as :-
+1. total coin earned
+2. total carrot harvested
+3. total seed purchased
 
 ## Tips
 
